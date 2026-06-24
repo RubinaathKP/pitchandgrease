@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PITCH & CREASE — Football & Cricket Jerseys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@700;800;900&family=Archivo:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS v4 CDN -->
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+  
+  <style>
+    /* Base typography definitions */
+    .font-expanded {
+      font-family: 'Archivo Expanded', sans-serif;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      line-height: 0.92;
+    }
+    .font-serif-italic {
+      font-family: 'Fraunces', serif;
+      font-style: italic;
+    }
+    .font-base {
+      font-family: 'Archivo', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-[#0A0A0A] text-[#F7F4EC] font-base overflow-x-hidden selection:bg-[#9B2C2C] selection:text-[#F7F4EC]">
+
+  <!-- Header -->
+  <header class="flex items-center justify-between px-[6vw] py-5 sticky top-0 z-50 bg-[#0f2419]/90 backdrop-blur-md border-b border-[#EDE6D3]/10">
+    <div class="logo font-expanded text-2xl uppercase tracking-tighter">
+      PITCH <span class="text-[#9B2C2C]">&amp;</span> CREASE
+    </div>
+    <nav class="hidden md:flex gap-8 text-sm uppercase font-semibold tracking-wider">
+      <a href="#codes" class="text-[#F7F4EC]/85 hover:text-[#F7F4EC] transition">Football</a>
+      <a href="#codes" class="text-[#F7F4EC]/85 hover:text-[#F7F4EC] transition">Cricket</a>
+      <a href="#builder" class="text-[#F7F4EC]/85 hover:text-[#F7F4EC] transition">Build Your Kit</a>
+      <a href="#drops" class="text-[#F7F4EC]/85 hover:text-[#F7F4EC] transition">Latest Drop</a>
+    </nav>
+    <button id="cart-btn" class="w-11 h-11 border border-[#EDE6D3]/30 rounded-full flex items-center justify-center cursor-pointer hover:border-[#EDE6D3] transition relative" aria-label="Open Shopping Cart">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M6 6L4 2H2"/>
+      </svg>
+      <span class="cart-count-badge absolute -top-1 -right-1 bg-[#9B2C2C] text-[#F7F4EC] text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center hidden">0</span>
+    </button>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative px-[6vw] pt-[90px] pb-[70px] min-height-[88vh] flex flex-col justify-center bg-radial-[ellipse_900px_500px_at_85%_10%] from-[#9B2C2C]/15 to-transparent bg-gradient-to-b to-[#161616]">
+    <!-- Texture line grid overlay -->
+    <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.015)_2px,transparent_2px)] bg-[size:100%_48px] pointer-events-none"></div>
+    
+    <div class="relative z-10">
+      <div class="eyebrow font-semibold tracking-[0.22em] text-xs uppercase text-[#9B2C2C] mb-[18px] flex items-center gap-2.5">
+        <span class="w-[7px] h-[7px] rounded-full bg-[#9B2C2C] inline-block"></span>
+        Season 25/26 · Two Codes, One Stitch
+      </div>
+      <h1 class="font-expanded text-5xl md:text-8xl leading-none text-[#F7F4EC] uppercase">
+        NINETY MINUTES.<br>
+        <span class="text-transparent [-webkit-text-stroke:2px_#EDE6D3]">NINETY OVERS.</span>
+      </h1>
+      <p class="font-serif-italic text-lg md:text-xl max-w-[520px] mt-[26px] text-[#EDE6D3]/75 leading-relaxed">
+        "Whatever your pitch — grass or crease — wear the kit that's actually yours. Club-grade football jerseys and cricket whites &amp; coloured kits, stock or fully custom."
+      </p>
+      <div class="flex gap-4 mt-[38px] flex-wrap">
+        <a href="#drops" class="bg-[#9B2C2C] text-[#F7F4EC] px-8 py-4 font-bold text-sm uppercase tracking-wider inline-flex items-center gap-2.5 transition hover:-translate-y-0.5">Shop the Drop →</a>
+        <a href="#builder" class="border border-[#EDE6D3]/40 text-[#F7F4EC] px-8 py-4 font-bold text-sm uppercase tracking-wider inline-flex items-center gap-2.5 transition hover:-translate-y-0.5">Build Your Kit ↗</a>
+      </div>
+      <div class="flex gap-3.5 mt-[60px] flex-wrap">
+        <span class="font-serif-italic text-sm py-2 px-[18px] border border-[#EDE6D3]/25 rounded-full text-[#EDE6D3]/85">Match-day fabric</span>
+        <span class="font-serif-italic text-sm py-2 px-[18px] border border-[#EDE6D3]/25 rounded-full text-[#EDE6D3]/85">Sublimated, never faded</span>
+        <span class="font-serif-italic text-sm py-2 px-[18px] border border-[#EDE6D3]/25 rounded-full text-[#EDE6D3]/85">Club &amp; country builds</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stitch Divider -->
+  <div class="w-full h-[30px] relative overflow-hidden">
+    <svg viewBox="0 0 1000 30" preserveAspectRatio="none" class="w-full h-full block">
+      <path d="M0,15 Q25,2 50,15 T100,15 T150,15 T200,15 T250,15 T300,15 T350,15 T400,15 T450,15 T500,15 T550,15 T600,15 T650,15 T700,15 T750,15 T800,15 T850,15 T900,15 T950,15 T1000,15" stroke="#EDE6D3" stroke-opacity="0.25" stroke-width="1.5" fill="none"/>
+      <g stroke="#9B2C2C" stroke-width="2">
+        <line x1="20" y1="9" x2="30" y2="21"/><line x1="45" y1="9" x2="55" y2="21"/>
+        <line x1="70" y1="9" x2="80" y2="21"/><line x1="95" y1="9" x2="105" y2="21"/>
+        <line x1="120" y1="9" x2="130" y2="21"/><line x1="145" y1="9" x2="155" y2="21"/>
+        <line x1="170" y1="9" x2="180" y2="21"/><line x1="195" y1="9" x2="205" y2="21"/>
+        <line x1="220" y1="9" x2="230" y2="21"/><line x1="245" y1="9" x2="255" y2="21"/>
+        <line x1="270" y1="9" x2="280" y2="21"/><line x1="295" y1="9" x2="305" y2="21"/>
+        <line x1="320" y1="9" x2="330" y2="21"/><line x1="345" y1="9" x2="355" y2="21"/>
+        <line x1="370" y1="9" x2="380" y2="21"/><line x1="395" y1="9" x2="405" y2="21"/>
+        <line x1="420" y1="9" x2="430" y2="21"/><line x1="445" y1="9" x2="455" y2="21"/>
+        <line x1="470" y1="9" x2="480" y2="21"/><line x1="495" y1="9" x2="505" y2="21"/>
+        <line x1="520" y1="9" x2="530" y2="21"/><line x1="545" y1="9" x2="555" y2="21"/>
+        <line x1="570" y1="9" x2="580" y2="21"/><line x1="595" y1="9" x2="605" y2="21"/>
+        <line x1="620" y1="9" x2="630" y2="21"/><line x1="645" y1="9" x2="655" y2="21"/>
+        <line x1="670" y1="9" x2="680" y2="21"/><line x1="695" y1="9" x2="705" y2="21"/>
+        <line x1="720" y1="9" x2="730" y2="21"/><line x1="745" y1="9" x2="755" y2="21"/>
+        <line x1="770" y1="9" x2="780" y2="21"/><line x1="795" y1="9" x2="805" y2="21"/>
+        <line x1="820" y1="9" x2="830" y2="21"/><line x1="845" y1="9" x2="855" y2="21"/>
+        <line x1="870" y1="9" x2="880" y2="21"/><line x1="895" y1="9" x2="905" y2="21"/>
+        <line x1="920" y1="9" x2="930" y2="21"/><line x1="945" y1="9" x2="955" y2="21"/>
+        <line x1="970" y1="9" x2="980" y2="21"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Pick Your Discipline -->
+  <section id="codes" class="px-[6vw] py-[90px]">
+    <div class="mb-[48px] max-w-[680px]">
+      <span class="font-serif-italic text-[#9B2C2C] text-lg mb-2.5 block">Two codes</span>
+      <h2 class="font-expanded text-4xl md:text-5xl uppercase text-[#F7F4EC]">PICK YOUR CODE</h2>
+      <p class="mt-4 text-[#EDE6D3]/70">Same obsession with fit and fabric, built for two different games.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-[18px]">
+      
+      <!-- Football Card -->
+      <div class="group relative aspect-[4/5] rounded bg-[#161616] border border-[#EDE6D3]/10 overflow-hidden flex flex-col justify-end p-8">
+        <div class="absolute inset-0 bg-cover bg-center bg-[linear-gradient(135deg,#1c1c1c,#0a0a0a)] opacity-55 transition-all duration-700 group-hover:scale-105 group-hover:opacity-70"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/90 to-transparent"></div>
+        <div class="relative z-10">
+          <span class="font-serif-italic text-sm text-[#EDE6D3]/75 mb-1.5 block">11 a side</span>
+          <h3 class="font-expanded text-4xl text-[#F7F4EC] mb-2.5">FOOTBALL</h3>
+          <p class="text-[#EDE6D3]/75 text-sm max-w-[280px]">Club replicas, custom builds, training kits — lightweight and cut for 90 minutes of work.</p>
+          <span class="mt-4 inline-flex items-center gap-2 text-[#9B2C2C] font-bold text-xs uppercase tracking-wider">Shop football →</span>
+        </div>
+      </div>
+
+      <!-- Cricket Card -->
+      <div class="group relative aspect-[4/5] rounded bg-[#161616] border border-[#EDE6D3]/10 overflow-hidden flex flex-col justify-end p-8">
+        <div class="absolute inset-0 bg-cover bg-center bg-[linear-gradient(135deg,#3a2317,#1c130c)] opacity-55 transition-all duration-700 group-hover:scale-105 group-hover:opacity-70"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/90 to-transparent"></div>
+        <div class="relative z-10">
+          <span class="font-serif-italic text-sm text-[#EDE6D3]/75 mb-1.5 block">22 yards</span>
+          <h3 class="font-expanded text-4xl text-[#F7F4EC] mb-2.5">CRICKET</h3>
+          <p class="text-[#EDE6D3]/75 text-sm max-w-[280px]">Whites, coloured ODI kits and club builds — breathable through a full day's play.</p>
+          <span class="mt-4 inline-flex items-center gap-2 text-[#9B2C2C] font-bold text-xs uppercase tracking-wider">Shop cricket →</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Stitch Divider 2 -->
+  <div class="w-full h-[30px] relative overflow-hidden">
+    <svg viewBox="0 0 1000 30" preserveAspectRatio="none" class="w-full h-full block">
+      <path d="M0,15 Q25,28 50,15 T100,15 T150,15 T200,15 T250,15 T300,15 T350,15 T400,15 T450,15 T500,15 T550,15 T600,15 T650,15 T700,15 T750,15 T800,15 T850,15 T900,15 T950,15 T1000,15" stroke="#EDE6D3" stroke-opacity="0.25" stroke-width="1.5" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- Drops / Products -->
+  <section id="drops" class="px-[6vw] py-[90px]">
+    <div class="mb-[48px] max-w-[680px]">
+      <span class="font-serif-italic text-[#9B2C2C] text-lg mb-2.5 block">Drop 01</span>
+      <h2 class="font-expanded text-4xl md:text-5xl uppercase text-[#F7F4EC]">FRESH OFF THE LINE</h2>
+      <p class="mt-4 text-[#EDE6D3]/70">This week's stock kits — football and cricket, side by side.</p>
+    </div>
+    
+    <!-- Product Horizontal Carousel -->
+    <div class="flex gap-5 overflow-x-auto pb-4 scrollbar-none snap-x snap-mandatory">
+      
+      <!-- Product Card 1 -->
+      <div class="min-w-[280px] bg-[#161616] border border-[#EDE6D3]/10 rounded flex-shrink-0 snap-start flex flex-col justify-between">
+        <div>
+          <div class="h-[280px] bg-gradient-to-tr from-[#16341f] to-[#0c2015] relative flex items-center justify-center overflow-hidden">
+            <span class="absolute top-3.5 left-3.5 bg-[#9B2C2C] text-[#F7F4EC] text-[10px] tracking-wider uppercase font-bold px-2.5 py-1 z-10">New</span>
+            <img src="man-utd-jersey.png" alt="Home Kit · Football" class="w-full h-full object-cover">
+          </div>
+          <div class="p-[18px]">
+            <h4 class="font-bold text-base mb-1 text-[#F7F4EC]">Home Kit · Football</h4>
+            <p class="text-xs text-[#EDE6D3]/60 mb-2">Club replica · short sleeve</p>
+            <div class="font-serif-italic text-[#EDE6D3] text-lg font-medium">₹4,500</div>
+          </div>
+        </div>
+        <div class="p-[18px] pt-0">
+          <button class="add-to-cart-btn w-full bg-white/10 hover:bg-[#9B2C2C] text-white hover:text-white transition text-xs font-bold tracking-wide uppercase py-3 cursor-pointer" data-product-id="football-home">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product Card 2 -->
+      <div class="min-w-[280px] bg-[#161616] border border-[#EDE6D3]/10 rounded flex-shrink-0 snap-start flex flex-col justify-between">
+        <div>
+          <div class="h-[280px] bg-gradient-to-tr from-[#3a2317] to-[#1c130c] relative flex items-center justify-center overflow-hidden">
+            <span class="absolute top-3.5 left-3.5 bg-[#9B2C2C] text-[#F7F4EC] text-[10px] tracking-wider uppercase font-bold px-2.5 py-1 z-10">New</span>
+            <img src="india-cricket-jersey.png" alt="ODI Whites · Cricket" class="w-full h-full object-cover">
+          </div>
+          <div class="p-[18px]">
+            <h4 class="font-bold text-base mb-1 text-[#F7F4EC]">ODI Whites · Cricket</h4>
+            <p class="text-xs text-[#EDE6D3]/60 mb-2">Club kit · full sleeve</p>
+            <div class="font-serif-italic text-[#EDE6D3] text-lg font-medium">₹4,800</div>
+          </div>
+        </div>
+        <div class="p-[18px] pt-0">
+          <button class="add-to-cart-btn w-full bg-white/10 hover:bg-[#9B2C2C] text-white hover:text-white transition text-xs font-bold tracking-wide uppercase py-3 cursor-pointer" data-product-id="cricket-whites">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div class="min-w-[280px] bg-[#161616] border border-[#EDE6D3]/10 rounded flex-shrink-0 snap-start flex flex-col justify-between">
+        <div>
+          <div class="h-[280px] bg-gradient-to-tr from-[#2d1b40] to-[#140c20] relative flex items-center justify-center overflow-hidden">
+            <span class="absolute top-3.5 left-3.5 bg-[#9B2C2C] text-[#F7F4EC] text-[10px] tracking-wider uppercase font-bold px-2.5 py-1 z-10">Custom</span>
+            <img src="csk-jersey.png" alt="Coloured Kit · Cricket" class="w-full h-full object-cover">
+          </div>
+          <div class="p-[18px]">
+            <h4 class="font-bold text-base mb-1 text-[#F7F4EC]">Coloured Kit · Cricket</h4>
+            <p class="text-xs text-[#EDE6D3]/60 mb-2">T20 style · custom name/no.</p>
+            <div class="font-serif-italic text-[#EDE6D3] text-lg font-medium">₹5,000</div>
+          </div>
+        </div>
+        <div class="p-[18px] pt-0">
+          <button class="add-to-cart-btn w-full bg-white/10 hover:bg-[#9B2C2C] text-white hover:text-white transition text-xs font-bold tracking-wide uppercase py-3 cursor-pointer" data-product-id="cricket-coloured">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product Card 4 -->
+      <div class="min-w-[280px] bg-[#161616] border border-[#EDE6D3]/10 rounded flex-shrink-0 snap-start flex flex-col justify-between">
+        <div>
+          <div class="h-[280px] bg-gradient-to-tr from-[#4a1c1c] to-[#200c0c] relative flex items-center justify-center overflow-hidden">
+            <span class="absolute top-3.5 left-3.5 bg-[#9B2C2C] text-[#F7F4EC] text-[10px] tracking-wider uppercase font-bold px-2.5 py-1 z-10">Custom</span>
+            <img src="milan-jersey.png" alt="Away Kit · Football" class="w-full h-full object-cover">
+          </div>
+          <div class="p-[18px]">
+            <h4 class="font-bold text-base mb-1 text-[#F7F4EC]">Away Kit · Football</h4>
+            <p class="text-xs text-[#EDE6D3]/60 mb-2">Club replica · custom name/no.</p>
+            <div class="font-serif-italic text-[#EDE6D3] text-lg font-medium">₹4,500</div>
+          </div>
+        </div>
+        <div class="p-[18px] pt-0">
+          <button class="add-to-cart-btn w-full bg-white/10 hover:bg-[#9B2C2C] text-white hover:text-white transition text-xs font-bold tracking-wide uppercase py-3 cursor-pointer" data-product-id="football-away">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Live Kit Customizer Section -->
+  <section id="builder" class="mx-[6vw] my-[90px] bg-[#EDE6D3] text-[#0A0A0A] rounded p-[6vw] grid grid-cols-1 lg:grid-cols-2 gap-8 items-center border border-white/10 shadow-2xl">
+    <div>
+      <span class="font-serif-italic text-[#9B2C2C] text-lg font-semibold block mb-2">03 · Build</span>
+      <h2 class="font-expanded text-4xl md:text-5xl tracking-tighter uppercase mb-4">YOUR NAME.<br>YOUR NUMBER.<br>YOUR GAME.</h2>
+      <p class="text-[#0A0A0A]/70 text-sm max-w-[480px] mb-6 leading-relaxed">
+        Pick the code, the kit, the colours. Add your name and number with a live preview. Match-day ready in days, for football or cricket.
+      </p>
+      
+      <!-- Customizer Inputs -->
+      <div class="flex flex-col gap-4 max-w-[380px] mb-8">
+        <div>
+          <label for="custom-name" class="block text-xs font-bold uppercase tracking-wider text-[#0A0A0A]/60 mb-1">Kit Name</label>
+          <input type="text" id="custom-name" placeholder="RAHANE" max-length="12" class="w-full bg-white border border-[#0A0A0A]/20 px-4 py-3 rounded text-sm text-[#0a0a0a] placeholder-[#0A0A0A]/30 focus:outline-none focus:border-[#9B2C2C]">
+        </div>
+        <div>
+          <label for="custom-number" class="block text-xs font-bold uppercase tracking-wider text-[#0A0A0A]/60 mb-1">Kit Number</label>
+          <input type="number" id="custom-number" placeholder="07" min="0" max="99" class="w-full bg-white border border-[#0A0A0A]/20 px-4 py-3 rounded text-sm text-[#0a0a0a] placeholder-[#0A0A0A]/30 focus:outline-none focus:border-[#9B2C2C]">
+        </div>
+      </div>
+      
+      <button id="customizer-add-btn" class="bg-[#9B2C2C] text-white hover:bg-[#0A0A0A] font-bold text-xs uppercase tracking-widest py-4 px-8 inline-flex items-center gap-2.5 transition">
+        Start Customizing &amp; Add →
+      </button>
+    </div>
+    
+    <!-- Kit Preview Display -->
+    <div class="h-[340px] border border-dashed border-[#0A0A0A]/25 rounded flex flex-col items-center justify-center relative bg-white/50 backdrop-blur-sm shadow-inner">
+      <div class="absolute inset-0 bg-[radial-gradient(#9B2C2C/10_1px,transparent_1px)] bg-[size:16px_16px] rounded pointer-events-none"></div>
+      <div id="preview-name" class="font-expanded text-3xl md:text-4xl text-[#0A0A0A] tracking-wider select-none">RAHANE</div>
+      <div id="preview-number" class="font-expanded text-7xl md:text-8xl text-[#9B2C2C] leading-none select-none mt-2">07</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black border-t border-[#EDE6D3]/10 px-[6vw] pt-[70px] pb-10">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div>
+        <div class="logo font-expanded text-2xl uppercase tracking-tighter mb-3.5">
+          PITCH <span class="text-[#9B2C2C]">&amp;</span> CREASE
+        </div>
+        <p class="text-[#EDE6D3]/60 text-sm max-w-[320px] leading-relaxed">
+          Premium football and cricket jerseys. Stock kits and fully custom builds, for players and fans who take both games seriously.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-[#EDE6D3]/50 text-xs font-bold tracking-widest uppercase mb-4">Football</h4>
+        <div class="flex flex-col gap-2.5 text-sm">
+          <a href="#" class="text-[#F7F4EC]/85 hover:text-white transition">Club Kits</a>
+          <a href="#" class="text-[#F7F4EC]/85 hover:text-white transition">Training Wear</a>
+          <a href="#" class="text-[#F7F4EC]/85 hover:text-white transition">Custom Builds</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-[#EDE6D3]/50 text-xs font-bold tracking-widest uppercase mb-4">Cricket</h4>
+        <div class="flex flex-col gap-2.5 text-sm">
+          <a href="#" class="text-[#F7F4EC]/85 hover:text-white transition">Whites</a>
+          <a href="#" class="text-[#F7F4EC]/85 hover:text-white transition">Coloured Kits</a>
+          <a href="#" class="text-[#F7F4EC]/85 hover:text-white transition">Custom Builds</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-[#EDE6D3]/50 text-xs font-bold tracking-widest uppercase mb-4">Company</h4>
+        <div class="flex flex-col gap-2.5 text-sm">
+          <a href="#" class="text-[#F7F4EC]/85 hover:text-white transition">About</a>
+          <a href="#" class="text-[#F7F4EC]/85 hover:text-white transition">Size Guide</a>
+          <a href="#" class="text-[#F7F4EC]/85 hover:text-white transition">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-[60px] pt-6 border-t border-[#EDE6D3]/8 flex justify-between flex-wrap gap-2.5 text-xs text-[#EDE6D3]/45">
+      <span>© 2026 Pitch &amp; Crease. All rights reserved.</span>
+      <span>Built for both games.</span>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Slide Drawer -->
+  <div id="cart-drawer" class="fixed inset-0 z-[100] bg-black/60 backdrop-blur-sm flex justify-end invisible transition-opacity duration-300">
+    <div class="drawer-content w-full max-w-md bg-[#0A0A0A] border-l border-white/10 h-full flex flex-col translate-x-full transition-transform duration-300">
+      
+      <!-- Drawer Header -->
+      <div class="p-6 border-b border-white/10 flex items-center justify-between">
+        <h3 class="font-expanded text-xl text-[#F7F4EC] uppercase">Your Cart</h3>
+        <button id="close-cart-btn" class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-white/70 hover:text-white hover:border-white transition cursor-pointer">✕</button>
+      </div>
+
+      <!-- Drawer Body (Items) -->
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 flex flex-col gap-4">
+        <!-- Dynamically Populated by script.js -->
+      </div>
+
+      <!-- Drawer Footer (Calculations & Checkout) -->
+      <div class="p-6 border-t border-white/10 bg-[#161616] flex flex-col gap-4">
+        <div class="flex justify-between text-sm text-[#EDE6D3]/70">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <div class="flex justify-between text-sm text-[#EDE6D3]/70">
+          <span>GST (18%)</span>
+          <span id="cart-tax">₹0</span>
+        </div>
+        <div class="flex justify-between font-bold text-base text-[#F7F4EC] pt-2 border-t border-white/10">
+          <span>Total</span>
+          <span id="cart-total">₹0</span>
+        </div>
+        <button id="checkout-btn" class="w-full bg-[#9B2C2C] hover:bg-[#aa3232] text-white font-bold py-4 text-xs uppercase tracking-widest transition mt-2 cursor-pointer">Proceed to Checkout</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Ecommerce logic linking -->
+  <script src="script.js"></script>
+
+</body>
+</html>
